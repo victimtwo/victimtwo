@@ -13,6 +13,8 @@
 
 ## about
 
+CARMEN FULLFIC! Will hide doubles.
+
 I have recently turned 18 years old, and I’m interested in gaming, movies, ARGs, and analog horror.
 
 I’m an introvert and quite awkward when it comes to social interactions. I rarely interact first, so it’s better not to wait for me to do that. Despite this, I love when people whisper to have a conversation, as I’m much more open in private most of the time.
@@ -95,5 +97,5 @@ I thrive on dark humor and insults as my way of joking around, but I do use tone
 > The Irresponsible Sunshine.
 
 
-![Mark H and Cesar T](IMG_4350.jpeg)
+
 
