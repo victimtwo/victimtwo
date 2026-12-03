@@ -5,11 +5,11 @@
 
 **18** · he/him · they/them
 
-> " You need to open the door NOW… I am not going away. " 🌹
+> The Kind Sunlight, With Heart To Spare For All Of Existence.
 
 ---
 
-![divider](IMG_8243.jpeg)
+
 
 ## about
 
