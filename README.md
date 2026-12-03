@@ -23,7 +23,6 @@ I thrive on dark humor and insults as my way of joking around, but I do use tone
 
 ---
 
-![divider](IMG_8243.jpeg)
 
 ## boundaries
 
@@ -32,7 +31,7 @@ I thrive on dark humor and insults as my way of joking around, but I do use tone
 - Don’t assume I’ll immediately friend you; I’m very selective
 - Do not try to flirt with me, keep it as a joke, I have a boyfriend
 
-![divider](IMG_8243.jpeg)
+
 
 ## dni
 
@@ -45,13 +44,11 @@ I thrive on dark humor and insults as my way of joking around, but I do use tone
 - People interested in me only for something they want
 - Carmen (PMOON) fictionkins; I’m a Carmen fullfic
 
-![divider](IMG_8243.jpeg)
 
 ## ints
 
 - Anyone in my same fandoms who also is NOT problematic
 
-![divider](IMG_8243.jpeg)
 
 ## fandoms
 
@@ -65,7 +62,6 @@ I thrive on dark humor and insults as my way of joking around, but I do use tone
 - Brawl Stars
 - The Mimic
 - Forsaken (partly)
-- Animal Hospital
 - Anomaly Café
 - Steven Universe
 - Cookie Run: Kingdom
@@ -96,8 +92,8 @@ I thrive on dark humor and insults as my way of joking around, but I do use tone
 
 ---
 
-> " Uh oh, bad decision, Mark! " 🌹
+> The Irresponsible Sunshine.
 
-![divider](IMG_8243.jpeg)
+
 ![Mark H and Cesar T](IMG_4350.jpeg)
-![divider](IMG_8243.jpeg)
+
