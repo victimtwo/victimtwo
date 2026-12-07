@@ -13,7 +13,7 @@
 
 ## about
 
-CARMEN FULLFIC! Will hide doubles.
+**__CARMEN FULLFIC! Will hide doubles.__**
 
 I have recently turned 18 years old, and I’m interested in gaming, movies, ARGs, and analog horror.
 
