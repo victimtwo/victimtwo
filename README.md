@@ -29,7 +29,7 @@ I thrive on dark humor and insults as my way of joking around, but I do use tone
 ## boundaries
 
 - Respect my interaction boundary tags
-- Do not copy, screenshot, or post any of my ponies
+- Do not copy, screenshot, or post any of my ponies UNLESS they’re a gift for you or you want a screenshot/video of us as a memory and I’ve given you perms to take them
 - Don’t assume I’ll immediately friend you; I’m very selective
 - Do not try to flirt with me, keep it as a joke, I have a boyfriend
 
